@@ -1,0 +1,249 @@
+body {
+    margin: auto;
+    background-color: #2a2838;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+
+.titulo {
+    text-align: center;
+}
+
+.titulo h1 {
+    font-size: 48px;
+    color: #ffffff;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+
+.cartasss {
+    margin: auto;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 30px;
+    justify-content: center;
+    width: 960px;
+}
+
+.carta {
+    width: 300px;
+    height: 460px;
+    padding: 10px;
+    border: 10px solid #c0c0c0;
+    border-radius: 20px;
+    box-sizing: border-box;
+    background: linear-gradient(
+        160deg, 
+        #ecc9f2, 
+        #cf93dd, 
+        #a85bbf
+    );
+}
+
+.carta:hover {
+    transform: translateY(-10px) scale(1.05);
+}
+
+.topo {
+    display: flex;
+    height: 36px;
+    align-items: center;
+    gap: 5px;
+    margin-bottom: 5px;
+}
+
+.estagio {
+    padding: 4px;
+    font-size: 8px;
+    font-weight: bold;
+    font-style: italic;
+    background-color: #f4f4f4;
+    border: 1px solid #555;
+}
+
+.bolinhaBranca {
+    width: 24px;
+    height: 24px;
+    border-radius: 50%;
+    background-color: #ffffff;
+    border: 2px solid #c0c0c0;
+}
+
+.bolinha {
+    width: 24px;
+    height: 24px;
+    border-radius: 50%;
+    background-color: #a85bbf;
+    border: 2px solid #ffffff;
+}
+
+.nome {
+    flex: 1;
+    font-size: 20px;
+    font-weight: bold;
+}
+    .nome h2 {
+      margin: 0;
+      font-size: 20px;
+    }
+
+.evolucao {
+    margin: 3px;
+    padding: 2px 2px;
+    font-size: 8px;
+    font-style: italic;
+    text-align: center;
+    background-color: rgba(255, 255, 255, 0.55);
+    border: 1px solid #888;
+}
+
+.ps {
+    font-size: 11px;
+    font-weight: bold;
+}
+
+.ps b {
+    font-size: 21px;
+}
+
+.carta img {
+    margin: auto;
+    display: block;
+    border: 4px solid #c0c0c5;
+    background-color: white;
+    width: 252px;
+    height: 165px;
+}
+
+.ataque {
+    box-sizing: border-box;
+    height: 120px;
+    padding-top: 8px;
+}
+
+.linha {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    margin-bottom: 2px;
+}
+
+.linha h3 {
+    flex: 1;
+    margin: auto;
+    font-size: 14px;
+    text-align: center;
+}
+
+.linhaBolinha {
+    display: flex;
+    gap: 2px;
+    width: 76px;
+}
+
+.linhaBolinha .bolinha {
+    width: 20px;
+    height: 20px;
+}
+
+.linhaBolinha .bolinhaBranca {
+    width: 20px;
+    height: 20px;
+}
+
+.dano {
+    width: 34px;
+    text-align: right;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+.ataque p {
+    font-size: 10px;
+    margin: auto;
+}
+
+.info {
+    display: flex;
+    align-items: center;
+    height: 20px;
+    box-sizing: border-box;
+    font-size: 9px;
+    font-weight: bold;
+    padding-top: 4px;
+    border-top: 1px solid #777
+}
+
+.fraqueza {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.fraqueza .bolinhaBranca {
+    width: 11px;
+    height: 11px;
+}
+
+.resistencia {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    justify-content: center;
+}
+
+.resistencia .bolinhaBranca {
+    width: 11px;
+    height: 11px;
+}
+
+.recuo {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    justify-content: flex-end;
+}
+
+.recuo .bolinhaBranca {
+    width: 11px;
+    height: 11px;
+}
+
+.rodapeCarta {
+    display: flex;
+    justify-content: space-between;
+    gap: 6px;
+    height: 40px;
+    margin-top: 4px;
+}
+
+.ilustracao {
+    width: 80px;
+    font-size: 7px;
+    font-weight: bold;
+    font-style: italic;
+}
+
+.descricao {
+    margin: 0;
+    font-size: 7px;
+    text-align: right;
+}
+
+.rodape {
+    text-align: center;
+    padding: 20px;
+    color: #ffffff;
+}
+
+@media (max-width: 1024px) {
+    .cartasss {
+        display: block;
+        width: 300px;
+    }
+
+    .carta {
+        margin-bottom: 30px;
+    }
+}
